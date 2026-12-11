@@ -1,0 +1,9 @@
+from random import randint
+computador = randint(0,5)
+print('Vou pensar em um número de 0 a 5 tente adivinhar')
+a = int(input('Em que número eu pensei:'))
+if computador ==a:
+    print('Então você acertou e ganhou da maquina')
+else:
+    print('Então você errou e a maquina ganhou')
+    print('Pensei no número...{}'.format(computador))
